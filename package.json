@@ -1,0 +1,22 @@
+{
+  "name": "@idirdev/logwatch",
+  "version": "1.0.0",
+  "description": "Real-time log file watcher with filtering and pattern matching.",
+  "main": "src/index.js",
+  "author": "idirdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idirdev/logwatch.git"
+  },
+  "keywords": [],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "bin": {
+    "logwatch": "./bin/cli.js"
+  }
+}
