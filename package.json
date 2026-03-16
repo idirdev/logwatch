@@ -18,5 +18,9 @@
   },
   "bin": {
     "logwatch": "./bin/cli.js"
+  },
+  "homepage": "https://github.com/idirdev/logwatch",
+  "bugs": {
+    "url": "https://github.com/idirdev/logwatch/issues"
   }
 }
